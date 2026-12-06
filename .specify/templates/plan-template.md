@@ -37,7 +37,7 @@
 - **境界分離**: バックエンド Entity/Enum と DTO を分離する。controller は service のみを呼び、service は repository のみを呼ぶ。フロントエンドのAPI DTOとUI状態も分離する。
 - **バリデーションと観測性**: DTOバリデーション、Serviceの業務バリデーション、共通エラーレスポンス、4xx/5xxログ、成功・入力不正・未検出・削除フローのAPI/手動検証を含める。
 - **日本語成果物**: `spec.md`, `plan.md`, `tasks.md`, `research.md`, `data-model.md`, `quickstart.md`, `contracts/` 配下の文書、チェックリスト、報告は日本語で作成する。
-- **Jiraブランチ運用**: メインタスクは `feature/SCRUM-x`、Jiraサブタスクは `feature/sub/<サブタスクキー>`、親課題のチェック項目は `feature/sub/<親課題キー>-<作業名>` を使う。各作業ブランチから親ブランチへ、全項目完了後は親ブランチから `main` へPull Requestを作成する。
+- **Jiraブランチ運用**: メインタスクは `feature/SCRUM-x`、サブタスクは `feature/sub/SCRUM-x` を使う。サブタスク完了時は親featureブランチへ、全サブタスク完了後は親featureブランチから `main` へPull Requestを作成する。
 
 ## プロジェクト構成
 

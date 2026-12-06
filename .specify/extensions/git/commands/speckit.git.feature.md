@@ -12,7 +12,6 @@ For Jira-backed work in this project, prefer explicit branch names:
 
 - Main Jira task: `feature/SCRUM-x` (example: `feature/SCRUM-6`)
 - Jira subtask: `feature/sub/SCRUM-x` (example: `feature/sub/SCRUM-16`)
-- Parent issue checklist item: `feature/sub/<parent-key>-<work-name>` (example: `feature/sub/SCRUM-34-auth-setup`)
 
 When the user provides one of these branch names, pass it through as `GIT_BRANCH_NAME` so the script creates the exact branch name.
 
@@ -73,5 +72,5 @@ If Git is not installed or the current directory is not a Git repository:
 ## Output
 
 The script outputs JSON with:
-- `BRANCH_NAME`: The branch name (e.g., `feature/SCRUM-6`, `feature/sub/SCRUM-16`, `feature/sub/SCRUM-34-auth-setup`, `003-user-auth`, or `20260319-143022-user-auth`)
+- `BRANCH_NAME`: The branch name (e.g., `feature/SCRUM-6`, `feature/sub/SCRUM-16`, `003-user-auth`, or `20260319-143022-user-auth`)
 - `FEATURE_NUM`: The numeric or timestamp prefix used
