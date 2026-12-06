@@ -26,9 +26,8 @@ The branch name must match one of these patterns:
 
 1. **Jira main task**: `^feature/SCRUM-[0-9]+$` (e.g., `feature/SCRUM-6`)
 2. **Jira subtask**: `^feature/sub/SCRUM-[0-9]+$` (e.g., `feature/sub/SCRUM-16`)
-3. **Jira checklist item**: `^feature/sub/SCRUM-[0-9]+(-[a-z0-9]+)+$` (e.g., `feature/sub/SCRUM-34-auth-setup`)
-4. **Sequential**: `^[0-9]{3,}-` (e.g., `001-feature-name`, `042-fix-bug`, `1000-big-feature`)
-5. **Timestamp**: `^[0-9]{8}-[0-9]{6}-` (e.g., `20260319-143022-feature-name`)
+3. **Sequential**: `^[0-9]{3,}-` (e.g., `001-feature-name`, `042-fix-bug`, `1000-big-feature`)
+4. **Timestamp**: `^[0-9]{8}-[0-9]{6}-` (e.g., `20260319-143022-feature-name`)
 
 ## Execution
 
@@ -42,7 +41,7 @@ If on a feature branch (matches either pattern):
 
 If NOT on a feature branch:
 - Output: `✗ Not on a feature branch. Current branch: <branch-name>`
-- Output: `Feature branches should be named like: feature/SCRUM-6, feature/sub/SCRUM-16, feature/sub/SCRUM-34-auth-setup, 001-feature-name, or 20260319-143022-feature-name`
+- Output: `Feature branches should be named like: feature/SCRUM-6, feature/sub/SCRUM-16, 001-feature-name, or 20260319-143022-feature-name`
 
 ## Graceful Degradation
 
