@@ -1,18 +1,16 @@
 <!--
 Sync Impact Report
-- Version change: 1.2.0 -> 1.2.1
+- Version change: 1.2.1 -> 1.3.0
 - Modified principles:
-  - IV. 仕様を唯一の正とする: 機能仕様成果物の正本ルートを `specs/` に明確化
+  - Jira連動ブランチ運用: 課題番号を追加消費せず、親課題のチェック項目ごとにレビューできる作業ブランチを許容
 - Added sections:
   - None
 - Removed sections:
   - None
 - Templates requiring updates:
   - ✅ .specify/templates/plan-template.md
-  - ✅ .specify/templates/tasks-template.md
-  - ✅ .specify/templates/constitution-template.md
   - ✅ AGENTS.md
-  - ✅ frontend/AGENTS.md
+  - ✅ Spec Kit の Git ブランチ作成・検証ガイドと検証スクリプト
 - Follow-up TODOs:
   - None
 -->
@@ -99,9 +97,13 @@ Sync Impact Report
 - Jira のメインタスクに対応するブランチは `feature/SCRUM-x` 形式で作成しなければならない。
 - Jira のサブタスクに対応するブランチは `feature/sub/SCRUM-x` 形式で作成しなければならない。
 - `x` は Jira issue key の数値部分であり、例として `SCRUM-6`, `SCRUM-16` を使用する。
+- 親課題のチェックリストで作業を管理するときは、項目ごとに親ブランチから
+  `feature/sub/<親課題キー>-<作業名>` を作成する。作業名は英小文字と数字を使い、単語をハイフンで区切る。
+  たとえば項目34.1の `feature/sub/SCRUM-34-auth-setup` から `feature/SCRUM-34` へ
+  Pull Request を作成し、レビュー後にマージする。
 - サブタスク完了時は `feature/sub/SCRUM-x` から対応する親ブランチ `feature/SCRUM-x` へ
   Pull Request を作成し、レビュー後にマージしなければならない。
-- すべてのサブタスクが完了した後、親ブランチ `feature/SCRUM-x` から `main` へ
+- すべてのサブタスクまたはチェック項目が完了した後、親ブランチ `feature/SCRUM-x` から `main` へ
   Pull Request を作成し、レビュー後にマージしなければならない。
 - Spec Kit の標準採番ブランチ (`001-*`, timestamp形式) は互換目的で許可するが、
   Jiraタスクで進める作業では Jira issue key に基づくブランチ名を優先しなければならない。
@@ -134,4 +136,4 @@ Sync Impact Report
 - Jiraタスクに対応する実装レビューでは、ブランチ名とPull Requestの向きが
   Jira連動ブランチ運用に従っていることを確認しなければならない。
 
-**Version**: 1.2.1 | **Ratified**: 2026-05-05 | **Last Amended**: 2026-05-09
+**Version**: 1.3.0 | **Ratified**: 2026-05-05 | **Last Amended**: 2026-12-06
